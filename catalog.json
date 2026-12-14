@@ -1,0 +1,10 @@
+{
+  "slug": "monobank",
+  "name": "monobank corporate API",
+  "category": "accounting-bank",
+  "summary": "Read monobank business accounts and statements, and prepare payments that a person signs in the app. Python, no dependencies.",
+  "usedIn": [],
+  "language": "Python",
+  "needs": ["MONO_TOKEN"],
+  "deployable": false
+}
